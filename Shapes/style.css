@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: blanchedalmond;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+div{
+    height: 200px;
+    width: 200px;
+}
+#box1{
+    background-color: rgb(228, 73, 12);
+}
+#box2{
+    background-color: rgb(226, 229, 9);
+}
+#box3{
+    background-color: rgb(174, 12, 228);
+}

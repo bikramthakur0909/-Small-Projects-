@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f8fb;
+    text-align: center;
+    height: 100%;
+    width: 100%;
+}
+header{
+    height: 50%;
+    background-image: url('RurqKDM.jpeg'); 
+    padding-top: 15%;
+    color: white;
+    font-size: xx-large;
+}
+header p{
+    color: black;
+    
+}
+header button{
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #0056b3;
+}
+section{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 50px;
+    font-size: xx-large;
+}
+section #one{
+    padding-top: 120px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    
+}
+section #one p{
+    margin-top: 10px;
+}
+section #two{
+    padding-top: 120px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+section #two p{
+    margin-top: 10px;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
